@@ -1,0 +1,18 @@
+{
+  "build": {
+    "core": "mcs51",
+    "f_cpu": "24000000L",
+    "mcu": "stc8g1k08",
+    "extra_flags": ""
+  },
+  "frameworks": [],
+  "name": "STC8G1K08 SOP8",
+  "upload": {
+    "maximum_ram_size": 1280,
+    "maximum_size": 8192,
+    "protocol": "stcgal",
+    "protocols": ["stcgal", "custom"]
+  },
+  "url": "https://www.stcmicro.com",
+  "vendor": "STC Micro"
+}

@@ -1,0 +1,23 @@
+# PlatformIO build outputs
+.pio/
+
+# SDCC intermediate files
+*.ihx
+*.hex
+*.map
+*.mem
+*.lk
+*.rel
+*.lst
+*.sym
+*.asm
+*.rst
+*.noi
+*.cdb
+
+# stcgal upload temp files
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
